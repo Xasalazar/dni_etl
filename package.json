@@ -1,0 +1,20 @@
+{
+  "name": "cedula-etl",
+  "version": "1.0.0",
+  "description": "ETL de cédulas contra fuente autorizada — streaming, concurrencia controlada, checkpoint/resume",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "dotenv": "^16.4.5",
+    "p-limit": "^6.1.0",
+    "stream-chain": "^2.2.5",
+    "stream-json": "^1.8.0",
+    "undici": "^6.19.2"
+  }
+}
